@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Voice Assistant System</title>
+
+  <!-- CSS link -->
+  <link rel="stylesheet" href="assistant.css">
+</head>
+<body>
+   <button id="show-history-btn">Show History</button>
+   <div id="history"></a></div>
+  <h1>Voice Assistant System</h1>
+  <div id="status">Click the microphone and speak</div>
+  <div id="transcript" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Microphone Button -->
+  <button id="mic-btn" aria-label="Activate voice assistant" title="Click to speak">
+    <svg id="mic-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <path d="M12 14a3 3 0 0 0 3-3V6a3 3 0 0 0-6 0v5a3 3 0 0 0 3 3z"/>
+      <path d="M19 10v1a7 7 0 0 1-14 0v-1"/>
+      <line x1="12" y1="19" x2="12" y2="23"/>
+      <line x1="8" y1="23" x2="16" y2="23"/>
+    </svg>
+  </button>
+
+  <!-- Camera Section -->
+  <div id="camera-container">
+    <video id="video" autoplay muted playsinline></video>
+    <canvas id="canvas" style="display:none;"></canvas>
+    <img id="photo" alt="Captured photo"/>
+    <video id="recorded-video" controls></video>
+    <div id="camera-actions">
+      <button id="take-photo-btn" class="camera-action-btn">Take Photo</button>
+      <button id="start-record-btn" class="camera-action-btn">Start Recording</button>
+      <button id="stop-record-btn" class="camera-action-btn" disabled>Stop Recording</button>
+      <button id="close-camera-btn" class="camera-action-btn">Close Camera</button>
+    </div>
+  </div>
+
+  <footer>© 2024 Voice Assistant System</footer>
+
+  <!-- JS link -->
+  <script src="assistant.js" defer></script>
+</body>
+</html>
+
+
